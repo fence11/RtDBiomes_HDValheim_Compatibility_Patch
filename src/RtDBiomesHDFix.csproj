@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net462</TargetFramework>
+    <AssemblyName>RtDBiomesHDFix</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="..\Libs\BepInEx.dll" Private="false" />
+    <Reference Include="..\Libs\0Harmony.dll" Private="false" />
+    <Reference Include="..\Libs\assembly_valheim.dll" Private="false" />
+    <Reference Include="..\Libs\UnityEngine.dll" Private="false" />
+    <Reference Include="..\Libs\UnityEngine.CoreModule.dll" Private="false" />
+  </ItemGroup>
+  <Target Name="CopyToHexium" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="..\Hexium" />
+  </Target>
+</Project>

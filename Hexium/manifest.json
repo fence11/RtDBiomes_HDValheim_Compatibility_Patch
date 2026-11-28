@@ -1,0 +1,10 @@
+{
+  "name": "RtDBiomes_HDValheim_Compatibility_Patch",
+  "version_number": "1.2.0",
+  "website_url": "",
+  "description": "Compatibility patch: stops Willybach's HD Valheim Textures from putting wrong textures on RtDBiomes trees",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360",
+    "Soloredis-RtDBiomes-3.2.4"
+  ]
+}
